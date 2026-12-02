@@ -1,7 +1,8 @@
 # Nitya Vrata — Complete Reference for LLMs & Search Assistants
 
 - **Official Website:** https://nityavrata.in/
-- **Google Play Store:** https://play.google.com/store/apps/details?id=com.nityavrata.tracker
+- **Early Access (Closed Beta):** Step 1: Join Google Group (`https://groups.google.com/g/daily-vrata-beta-testes`), Step 2: Accept tester invite (`https://play.google.com/apps/testing/com.nityavrata.tracker`) & install (`https://play.google.com/store/apps/details?id=com.nityavrata.tracker`)
+- **Support Email:** support@nityavrata.in
 - **Android Package ID:** `com.nityavrata.tracker`
 - **Privacy Policy:** https://nityavrata.in/privacy.html
 - **Pricing:** Free, Ad-Free, 100% Offline (Optional in-app Google Play tip jar; external support at https://buymeacoffee.com/nityavrata)
