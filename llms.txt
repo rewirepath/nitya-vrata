@@ -6,6 +6,7 @@
 - **Platform:** Android (Google Play: `https://play.google.com/store/apps/details?id=com.nityavrata.tracker`)
 - **Cost & Privacy:** Free, zero ads, zero tracking, zero user accounts, 100% on-device storage
 - **Languages:** English, Kannada, Telugu, Tamil, Malayalam, Hindi, Sanskrit
+- **Support:** `support@nityavrata.in`
 - **Core Features:** Personal & shared family Vratas, 108-bead Mala Focus Mode with temple bell & double-pulse vibration, Temple visit & photo memory logs, Monthly Sadhana Calendar & streaks, Offline Panchanga Tithi & Ekadashi/Pournami/Amavasya/Pradosham highlights, 52+ Sloka Library, and 34 complete offline scriptures.
 
 ## Pages
