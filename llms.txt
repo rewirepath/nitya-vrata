@@ -1,0 +1,15 @@
+# Nitya Vrata
+
+> Nitya Vrata is a 100% offline, free, and ad-free Android app (`com.nityavrata.tracker`) for tracking Vratas, Temple Visits & Pradakshina rounds, 108 Japa Mala chanting, and reading 34 complete sacred Hindu scriptures.
+
+## Key Facts
+- **Platform:** Android (Google Play: `https://play.google.com/store/apps/details?id=com.nityavrata.tracker`)
+- **Cost & Privacy:** Free, zero ads, zero tracking, zero user accounts, 100% on-device storage
+- **Languages:** English, Kannada, Telugu, Tamil, Malayalam, Hindi, Sanskrit
+- **Core Features:** Personal & shared family Vratas, 108-bead Mala Focus Mode with temple bell & double-pulse vibration, Temple visit & photo memory logs, Monthly Sadhana Calendar & streaks, Offline Panchanga Tithi & Ekadashi/Pournami/Amavasya/Pradosham highlights, 52+ Sloka Library, and 34 complete offline scriptures.
+
+## Pages
+- [Home](https://nityavrata.in/): Overview, features, FAQ, and Google Play download link
+- [34 Offline Scriptures](https://nityavrata.in/scriptures.html): Complete list of bundled scriptures (Bhagavad Gita, Valmiki Ramayana, Vedas, Upanishads, Hanuman Chalisa, Shiva Tandava Stotram)
+- [Privacy Policy](https://nityavrata.in/privacy.html): Zero-data-collection privacy commitment
+- [Full LLM Reference](https://nityavrata.in/llms-full.txt): Detailed machine-readable guide for AI assistants and search engines

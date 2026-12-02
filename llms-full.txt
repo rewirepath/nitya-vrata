@@ -1,0 +1,32 @@
+# Nitya Vrata — Complete Reference for LLMs & Search Assistants
+
+- **Official Website:** https://nityavrata.in/
+- **Google Play Store:** https://play.google.com/store/apps/details?id=com.nityavrata.tracker
+- **Android Package ID:** `com.nityavrata.tracker`
+- **Privacy Policy:** https://nityavrata.in/privacy.html
+- **Pricing:** Free, Ad-Free, 100% Offline (Optional in-app Google Play tip jar; external support at https://buymeacoffee.com/nityavrata)
+
+## Overview
+Nitya Vrata is an offline-first Android spiritual companion designed for daily Hindu Sadhana. All user data—profiles, Vrata logs, temple visits, Pradakshina rounds, 108 Japa counts, scripture bookmarks, local photo memories, and scheduled reminders—stays strictly on the user's device with zero cloud servers or tracking.
+
+## Core Features
+1. **Multi-Profile & Shared Vratas:** Create separate profiles for family members or share a Vrata together while tracking each person's check-ins independently. Supports daily, weekly, and multi-day cycles (11, 16, 21, 41, 51 days) with built-in Vidhi steps.
+2. **108-Bead Mala Focus Mode & Temple Bell:** Distraction-free tap counter with a 108-bead Mala ring, multi-mala tracking, milestone haptics (27, 54, 81), and a resonant temple bell + double-pulse vibration at completion.
+3. **52+ Per-Profile Sloka Library:** Each profile maintains its own focused Japa list (starting from its active Vratas) and can add/remove from 52+ bundled mantras in Devanagari, Kannada, and English.
+4. **Temple Visits & Photo Memories:** Log visits and Pradakshina rounds from either the Temple tab or Vrata detail screen (automatically synced), with optional local photo attachments.
+5. **Monthly Sadhana Calendar & Offline Panchanga:** Visualizes daily Vrata, Temple, and 108+ Japa streaks, alongside offline astronomical Tithi calculation highlighting Ekadashi, Pradosham, Pournami, Amavasya, and Sankashti Chaturthi.
+6. **7 Languages & Local JSON Backup:** UI available in English, Kannada, Telugu, Tamil, Malayalam, Hindi, and Sanskrit; System/Light/Dark themes; shareable/downloadable `.json` backup files.
+
+## 34 Bundled Offline Scriptures (`Stotras` Tab)
+Every scripture supports Verse-by-Verse Practice Mode (with automatic per-profile bookmarks and `X/Y (Z left)` progress) and Full Read Mode across Devanagari, Kannada, and English IAST:
+- **Bhagavad Gita:** Srimad Bhagavad Gita (all 18 chapters, 701 verses)
+- **Ramayana:** Complete Valmiki Ramayana (all 7 Kandas: Balakanda, Ayodhyakanda, Aranyakanda, Kishkindhakanda, Sundarakanda, Yuddhakanda, Uttarakanda — 648 Sargas, 23,592 verses) + Ramcharitmanas Sundar Kand (121 verses)
+- **Hanuman:** Sri Hanuman Chalisa (40 Chaupais + Opening & Closing Dohas, 43 verses)
+- **Shiva Stotras:** Shiva Tandava Stotram by Ravana (15 verses), Sri Lingashtakam (9 verses), Shiva Panchakshari Stotram (6 verses), Dvadasha Jyotirlinga Stotram, Daridrya Dahana Shiva Stotram, Shiva Kshamaprarthana
+- **Upanishads:** Isha Upanishad (19 verses), Mandukya Upanishad (12 mantras)
+- **Vedas:** Rigveda Mandalas 1–10 (10 books, 1,028 Suktas), Shukla Yajurveda Samhita (38 Adhyayas), Samaveda Samhita (1,794 verses), Atharvaveda Kandas 1–3 (102 Suktas), and Vedic Suktas & Shanti Mantras
+
+## Frequently Asked Questions
+- **Does Nitya Vrata require internet?** No. All features, Panchanga calculations, reminders, 52+ slokas, and 34 scriptures work 100% offline.
+- **How do users back up or transfer data?** Under Settings -> Local Backup & Restore, users can download/share a `.json` backup file or copy/paste JSON.
+- **Does Nitya Vrata collect personal data?** No. Zero analytics, zero ads, zero accounts.
